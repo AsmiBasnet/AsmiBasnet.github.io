@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Asmi Basnet | AI Engineer & Forward Deployed Engineer</title>
-<meta name="description" content="Asmi Basnet: AI engineer building RAG, agent and data systems. M.S. Analytics, Saint Louis University.">
+<title>Asmi Basnet | Senior Data Engineer · Data Analytics &amp; Business Intelligence</title>
+<meta name="description" content="Asmi Basnet: Senior Data Engineer and analytics professional (~7 years) across healthcare, banking, and insurance. Databricks, PySpark, Snowflake, dbt, Amazon Redshift, AWS, Azure, Power BI.">
 <meta name="theme-color" content="#f5f9ff">
 <link rel="canonical" href="https://asmibasnet.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -163,6 +163,12 @@ nav a:hover{color:var(--primary)}
 .exp .org{font-weight:700;color:var(--muted);margin-bottom:.9rem}
 .exp ul{padding-left:1.2rem;color:var(--muted);line-height:1.9;font-size:.95rem}
 
+/* skills */
+.skills-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;max-width:1060px;margin:3rem auto 0}
+.skill-card{background:var(--card);backdrop-filter:blur(20px);border:1px solid var(--border);border-radius:24px;padding:1.5rem 1.7rem;box-shadow:0 15px 40px var(--shadow)}
+.skill-card h3{font-size:1.05rem;font-weight:700;margin-bottom:.75rem;color:var(--text)}
+.skill-card .tags{margin-top:0}
+
 /* about */
 .about-layout{display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;margin-top:3rem}
 .nb{background:var(--card);backdrop-filter:blur(10px);border:2px solid var(--text);box-shadow:4px 4px 0 var(--neo);border-radius:32px;padding:2rem;transition:transform .3s}
@@ -192,7 +198,7 @@ footer .soc a:hover{color:var(--primary)}
   .hero-layout{grid-template-columns:1fr;gap:1.5rem}
   .hero-center{order:-1}
   .hero-right{flex-direction:row;flex-wrap:wrap}.stat-card{flex:1;min-width:150px}
-  .featured,.about-layout,.work-grid{grid-template-columns:1fr}
+  .featured,.about-layout,.work-grid,.skills-grid{grid-template-columns:1fr}
   .contact-grid{grid-template-columns:1fr 1fr}
   section{padding:4rem 0}
 }
@@ -208,8 +214,8 @@ footer .soc a:hover{color:var(--primary)}
   <div class="container">
     <a href="#hero" class="logo">Asmi Basnet.</a>
     <nav aria-label="Primary"><ul>
-      <li><a href="#about">About</a></li><li><a href="#projects">Projects</a></li>
-      <li><a href="#case-study">Case Study</a></li><li><a href="#build">How I Build</a></li><li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li><li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li><li><a href="#build">How I Build</a></li><li><a href="#about">About</a></li>
       <li><a href="#resume">Resume</a></li><li><a href="#contact">Contact</a></li>
     </ul></nav>
     <button class="theme-toggle" id="themeBtn" aria-label="Toggle light and dark theme"><div class="track"><div class="thumb"></div><span class="sun">☀</span><span class="moon">☾</span></div></button>
@@ -220,28 +226,28 @@ footer .soc a:hover{color:var(--primary)}
 <section class="hero" id="hero">
   <div class="container">
     <div class="hero-header">
-      <div class="badge"><i></i>Available for AI Engineer &amp; FDE roles</div>
-      <h1>Hi, I'm Asmi <span>Building AI Systems That Ship</span></h1>
-      <p class="subtitle">AI Engineer passionate about retrieval, agents and data systems that answer real questions, and about measuring whether they are right.</p>
-      <div class="building"><i></i><span><b>Currently building:</b> PolicyGuard v2, adding an agent layer, an evaluation set and CI to my offline RAG compliance suite.</span></div>
+      <div class="badge"><i></i>Senior Data Engineer · Data Analytics &amp; Business Intelligence</div>
+      <h1>Hi, I'm Asmi <span>Engineering Data Systems at Scale</span></h1>
+      <p class="subtitle">Senior Data Engineer and analytics professional with approximately 7 years of experience across healthcare, banking, and insurance—building scalable ETL/ELT pipelines, batch &amp; streaming workloads, cloud lakehouses, dimensional models, and BI datasets.</p>
+      <div class="building"><i></i><span><b>Currently at Tenet Healthcare:</b> Architecting AWS &amp; Delta Lake lakehouses, PySpark streaming pipelines (10M+ daily records), and HIPAA-aligned Redshift &amp; dbt data marts.</span></div>
     </div>
     <div class="hero-layout">
       <div class="hero-left">
-        <div class="about-mini">AI Engineering,<br>RAG &amp; Agent Systems,<br>Data Pipelines &amp;<br>Forward Deployed Work.</div>
+        <div class="about-mini">Cloud Lakehouses &amp; Medallion,<br>Batch &amp; Streaming ETL/ELT,<br>Dimensional Modeling &amp; dbt,<br>Enterprise BI &amp; Governance.</div>
         <div class="cta-group">
           <a class="btn btn-primary" href="#contact">Get In Touch</a>
-          <a class="btn btn-secondary" href="#projects">View Projects</a>
-          <a class="btn btn-secondary" href="https://asmibasnet.github.io/webMCP/" target="_blank" rel="noopener">Live Demo ↗</a>
+          <a class="btn btn-secondary" href="#experience">Experience</a>
+          <a class="btn btn-secondary" href="#projects">Projects</a>
         </div>
       </div>
       <div class="hero-center"><img src="assets/portrait.png" alt="Portrait of Asmi Basnet"></div>
       <div class="hero-right">
-        <div class="stat-card"><h3>11</h3><p>WebMCP tools in Nepal Disaster Watch</p></div>
-        <div class="stat-card"><h3>34k+</h3><p>Synthetic EHR Records Queried</p></div>
-        <div class="stat-card"><h3>77</h3><p>Districts cross-referenced by one tool</p></div>
+        <div class="stat-card"><h3>~7 yrs</h3><p>Healthcare, Banking &amp; Insurance Data Engineering</p></div>
+        <div class="stat-card"><h3>10M+</h3><p>Daily Records Processed Across Streaming &amp; ETL/ELT</p></div>
+        <div class="stat-card"><h3>$150K</h3><p>Annual Savings via Legacy Hadoop-to-AWS Migration</p></div>
       </div>
     </div>
-    <div class="tech"><span>Python</span><span>SQL</span><span>FAISS</span><span>PyTorch</span><span>DuckDB</span><span>Docker</span><span>Streamlit</span><span>Go</span></div>
+    <div class="tech"><span>Python</span><span>SQL</span><span>PySpark</span><span>Databricks</span><span>Snowflake</span><span>dbt</span><span>Redshift</span><span>AWS</span><span>Azure</span><span>Power BI</span></div>
   </div>
 </section>
 <hr class="line">
@@ -249,7 +255,7 @@ footer .soc a:hover{color:var(--primary)}
 <section id="projects">
   <div class="container">
     <h2 class="section-header">Things I've Built</h2>
-    <p class="sub">End-to-end AI and data systems built around retrieval, evaluation and clear architecture, from RAG and agents to warehouses and ML.</p>
+    <p class="sub">End-to-end data engineering, SQL warehousing, quality validation, and applied AI/ML systems built around clear schemas, automated checks, and measurable architecture.</p>
     <div class="categories" id="cats"></div>
     <div class="featured">
       <div class="preview" id="preview"><div><small id="fType"></small><h3 id="fTitle"></h3></div><div class="flow" id="fFlow"></div></div>
@@ -291,21 +297,63 @@ footer .soc a:hover{color:var(--primary)}
 <section id="build">
   <div class="container">
     <h2 class="build-title">How I Build?</h2>
-    <div class="step"><div class="num">01</div><h3>Questions.</h3>
-      <div class="neo">Problem framing. Data checks. What "correct" means.</div>
-      <div class="neo-row"><div class="neo"><b>Schemas</b>Relational design</div><div class="neo"><b>Data Quality</b>Validation rules</div></div></div>
-    <div class="step"><div class="num">02</div><h3>Retrieval.</h3>
-      <div class="neo">Embeddings. Search. Baselines before complexity.</div>
-      <div class="neo-row"><div class="neo"><b>FAISS</b>Vector search</div><div class="neo"><b>PyTorch</b>Models</div></div></div>
-    <div class="step"><div class="num">03</div><h3>Engines.</h3>
-      <div class="neo">Columnar queries. Clean transforms. Tested pipelines.</div>
-      <div class="neo-row"><div class="neo"><b>DuckDB</b>Fast analytics</div><div class="neo"><b>SQL &amp; Go</b>Transforms and validators</div></div></div>
-    <div class="step"><div class="num">04</div><h3>Explainability.</h3>
-      <div class="neo">Show why an output was produced so people can trust it.</div>
-      <div class="neo-row"><div class="neo"><b>SHAP</b>Explanations</div><div class="neo"><b>XGBoost</b>Risk models</div></div></div>
-    <div class="step" style="margin-bottom:0"><div class="num">05</div><h3>Products.</h3>
-      <div class="neo">Package it. Document it. Put it in front of users.</div>
-      <div class="neo-row"><div class="neo"><b>Docker</b>Packaging</div><div class="neo"><b>Streamlit</b>Interfaces</div><div class="neo"><b>FastAPI</b>Services</div></div></div>
+    <div class="step"><div class="num">01</div><h3>Lakehouses &amp; Streaming.</h3>
+      <div class="neo">Medallion architecture (Bronze, Silver, Gold). Batch &amp; near-real-time ingestion across 50+ source systems.</div>
+      <div class="neo-row"><div class="neo"><b>Databricks &amp; Delta Lake</b>Distributed transforms</div><div class="neo"><b>Kafka, Kinesis &amp; Spark</b>Structured Streaming</div></div></div>
+    <div class="step"><div class="num">02</div><h3>Warehousing &amp; Modeling.</h3>
+      <div class="neo">Star schemas, fact &amp; dimension tables, SCD Type 1/2, clustering keys, and sort/distribution tuning.</div>
+      <div class="neo-row"><div class="neo"><b>Snowflake &amp; Redshift</b>Cloud data marts</div><div class="neo"><b>dbt &amp; PostgreSQL / PostGIS</b>Tested SQL &amp; geospatial models</div></div></div>
+    <div class="step"><div class="num">03</div><h3>Quality &amp; Governance.</h3>
+      <div class="neo">Source-to-target reconciliation, controlled schema evolution, PII/PHI masking, HIPAA &amp; SOC 2 compliance.</div>
+      <div class="neo-row"><div class="neo"><b>Great Expectations &amp; dbt</b>Automated data tests</div><div class="neo"><b>IAM, KMS &amp; RBAC</b>Encryption &amp; access control</div></div></div>
+    <div class="step"><div class="num">04</div><h3>Cloud, IaC &amp; Orchestration.</h3>
+      <div class="neo">Infrastructure as code, SLA management, monitoring alerts, and legacy-to-cloud cost optimization.</div>
+      <div class="neo-row"><div class="neo"><b>AWS &amp; Azure</b>Glue, EMR, ADF, Functions</div><div class="neo"><b>Terraform, CloudFormation &amp; MWAA</b>Airflow &amp; CI/CD</div></div></div>
+    <div class="step" style="margin-bottom:0"><div class="num">05</div><h3>BI &amp; Semantic Layers.</h3>
+      <div class="neo">Pre-aggregated tables, executive KPI dashboards, self-service analytics, and reusable ML feature pipelines.</div>
+      <div class="neo-row"><div class="neo"><b>Power BI &amp; Tableau</b>Semantic layers</div><div class="neo"><b>Qlik Sense</b>High-speed reporting</div><div class="neo"><b>Python &amp; ML Pipelines</b>Feature engineering</div></div></div>
+  </div>
+</section>
+<hr class="line">
+
+<section id="skills">
+  <div class="container">
+    <h2 class="section-header">Technical Skills</h2>
+    <p class="sub">Full-stack data engineering, cloud lakehouse, dimensional warehousing, governance, and business intelligence toolkit.</p>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <h3>Programming &amp; SQL Analytics</h3>
+        <div class="tags"><span>Advanced SQL</span><span>Python</span><span>PySpark</span><span>Scala</span><span>Bash/Shell</span><span>Spark SQL</span><span>Distributed Processing</span><span>Query Optimization</span></div>
+      </div>
+      <div class="skill-card">
+        <h3>Data Engineering &amp; Streaming</h3>
+        <div class="tags"><span>Databricks</span><span>Apache Spark</span><span>Structured Streaming</span><span>Delta Lake</span><span>Medallion Architecture</span><span>dbt</span><span>Kafka</span><span>Kinesis</span><span>Hadoop</span><span>SSIS</span><span>REST APIs</span><span>Apigee</span></div>
+      </div>
+      <div class="skill-card">
+        <h3>Data Warehousing &amp; Modeling</h3>
+        <div class="tags"><span>Snowflake</span><span>Amazon Redshift</span><span>PostgreSQL</span><span>PostGIS</span><span>SQL Server</span><span>Dimensional Modeling</span><span>Star Schemas</span><span>Fact &amp; Dimension Tables</span><span>SCD Type 1/2</span><span>Data Marts</span></div>
+      </div>
+      <div class="skill-card">
+        <h3>Cloud &amp; Orchestration</h3>
+        <div class="tags"><span>AWS S3</span><span>Glue</span><span>EMR</span><span>Redshift</span><span>Kinesis</span><span>MWAA</span><span>IAM &amp; KMS</span><span>Azure Data Factory</span><span>Blob Storage</span><span>Azure Functions</span><span>Azure Monitor</span><span>Apache Airflow</span></div>
+      </div>
+      <div class="skill-card">
+        <h3>Business Intelligence &amp; Reporting</h3>
+        <div class="tags"><span>Power BI</span><span>Tableau</span><span>Qlik Sense</span><span>Semantic Layers</span><span>KPI Dashboards</span><span>Executive Reporting</span><span>Self-Service Analytics</span><span>Ad Hoc Analysis</span></div>
+      </div>
+      <div class="skill-card">
+        <h3>Data Analysis &amp; Quality</h3>
+        <div class="tags"><span>Data Profiling</span><span>Source-to-Target Reconciliation</span><span>Root-Cause Analysis</span><span>Schema Drift</span><span>Completeness &amp; Uniqueness Checks</span><span>Great Expectations</span><span>dbt Tests</span></div>
+      </div>
+      <div class="skill-card">
+        <h3>DevOps, Monitoring &amp; Governance</h3>
+        <div class="tags"><span>Terraform</span><span>CloudFormation</span><span>Git</span><span>CI/CD</span><span>CloudWatch</span><span>Spark UI</span><span>SLA Management</span><span>RBAC</span><span>Encryption &amp; Masking</span><span>PII/PHI</span><span>HIPAA</span><span>SOC 2</span></div>
+      </div>
+      <div class="skill-card">
+        <h3>Advanced Analytics &amp; Formats</h3>
+        <div class="tags"><span>Feature Engineering</span><span>ML Data Pipelines</span><span>Parquet</span><span>JSON</span><span>CSV</span><span>XML</span></div>
+      </div>
+    </div>
   </div>
 </section>
 <hr class="line">
@@ -313,98 +361,72 @@ footer .soc a:hover{color:var(--primary)}
 <section id="experience">
   <div class="container">
     <h2 class="section-header">Experience</h2>
-    <p class="sub">Hands-on work spanning AI engineering, RAG pipelines, ML models, spatial data science, and embedded robotics.</p>
+    <p class="sub">Approximately 7 years building scalable ETL/ELT pipelines, cloud lakehouses, dimensional models, and BI systems across healthcare, banking, and insurance.</p>
     <div class="exp-grid">
       <article class="exp">
-        <div class="top"><span class="d">Aug 2025 – Present · Hybrid</span><span class="n">01</span></div>
-        <h3>Research Assistant (AI &amp; RAG Systems)</h3>
-        <div class="org">Saint Louis University · St. Louis, MO</div>
+        <div class="top"><span class="d">Feb 2024 – Present · Dallas, TX</span><span class="n">01</span></div>
+        <h3>Senior Data Engineer</h3>
+        <div class="org">Tenet Healthcare · Dallas, TX</div>
         <ul>
-          <li>Engineered an enterprise RAG (Retrieval-Augmented Generation) pipeline for automated HR compliance Q&amp;A, leveraging FAISS for low-latency semantic vector retrieval across institutional policy documents.</li>
-          <li>Integrated local, quantized LLM inference engines to ensure offline execution, complete data isolation, and strict compliance with confidential institutional privacy standards.</li>
-          <li>Established multi-stage guardrail architectures using dynamic cosine similarity thresholds, curtailing hallucinations and out-of-domain queries by over 30%.</li>
-          <li>Implemented automated citation validation algorithms to map generated answers directly to underlying policy documents, guaranteeing fully auditable, verifiable outputs.</li>
-          <li>Built structured JSONL audit logging pipelines and observability monitors to track retrieval relevance, citation coverage, and latency metrics across complex edge-case evaluations.</li>
+          <li>Developed enterprise healthcare ETL/ELT pipelines using Databricks, PySpark, SQL, and Amazon Redshift to integrate clinical, insurance claims, coverage eligibility, and revenue cycle data across 50+ source systems.</li>
+          <li>Architected an AWS-based lakehouse using Apache Kafka, Amazon S3, Delta Lake (Bronze, Silver, Gold layers), Databricks, Snowflake, and Amazon Redshift for operational, executive, and self-service BI analytics (Power BI, Tableau).</li>
+          <li>Engineered near-real-time healthcare claims ingestion pipelines using Amazon Kinesis and PySpark Structured Streaming, processing 10M+ records daily and reducing data latency from hours to minutes.</li>
+          <li>Designed and tested reusable dbt dimensional models and Redshift data marts (star schemas, fact/dimension tables), accelerating product development by 30%, while Redshift query tuning, sort keys, and distribution strategies cut dashboard turnaround by 40%.</li>
+          <li>Automated completeness/uniqueness checks (Great Expectations, dbt tests), controlled Spark schema evolution maintaining 99% uptime, and orchestrated batch ETL/ELT workflows on Amazon MWAA (Airflow).</li>
+          <li>Led legacy Hadoop-to-AWS migration achieving $150K in annual savings; implemented HIPAA-aligned AWS IAM, KMS encryption, and dynamic data masking for PHI; automated Databricks/Redshift provisioning via Terraform &amp; CloudFormation (days to hours); mentored 4 engineers, cutting deployment incidents by 30%.</li>
         </ul>
-        <div class="tags"><span>Python</span><span>FAISS</span><span>Quantized LLMs</span><span>Offline RAG</span><span>Guardrails</span><span>Audit Logging</span></div>
+        <div class="tags"><span>Databricks</span><span>PySpark</span><span>Delta Lake</span><span>Amazon Redshift</span><span>Snowflake</span><span>dbt</span><span>Kafka / Kinesis</span><span>MWAA</span><span>Terraform</span><span>HIPAA</span></div>
       </article>
 
       <article class="exp">
-        <div class="top"><span class="d">Jul 2023 – May 2024 · Remote</span><span class="n">02</span></div>
-        <h3>Data Scientist</h3>
-        <div class="org">Rabin Nirman Sewa · Kathmandu, Nepal</div>
+        <div class="top"><span class="d">Aug 2021 – Dec 2023 · Pittsburgh, PA</span><span class="n">02</span></div>
+        <h3>Data Engineer</h3>
+        <div class="org">PNC Financial Services · Pittsburgh, PA</div>
         <ul>
-          <li>Analyzed spatial, geographic, and field-survey datasets using Python and SQL to optimize transmission tower placement and right-of-way (ROW) clearance along complex terrain.</li>
-          <li>Developed automated tracking pipelines and interactive operational dashboards (Power BI / Excel) to monitor material procurement, line stringing progress, and labor allocation across high-voltage distribution sites.</li>
-          <li>Performed exploratory data analysis (EDA) on contractor delivery timelines and weather disruptions, improving project schedule forecasting accuracy and resource utilization by 15%.</li>
+          <li>Developed and maintained cross-cloud ETL/ELT pipelines (AWS &amp; Azure), processing 10M+ daily financial and billing records plus 5M+ nightly records via Python-based AWS Glue jobs for operational reporting and reconciliation.</li>
+          <li>Designed reusable Snowflake dimensional models and tuned clustering keys, cutting interactive analytical dashboard load times from 45 seconds to under 10 seconds and speeding Qlik Sense refresh cycles from 2 hours to 15 minutes.</li>
+          <li>Performed SQL/Python source-to-target profiling, optimized SQL MERGE reconciliation logic, and transformed geospatial datasets in PostgreSQL and PostGIS for location-based financial risk analysis.</li>
+          <li>Automated source validation with Python and Great Expectations (reducing troubleshooting incidents by 25%), automated partner feeds via Python &amp; Azure Functions (cutting latency from 24 hours to &lt;30 minutes), and modernized SSIS workflows via Azure Data Factory (40% faster nightly runtime).</li>
+          <li>Configured Azure Monitor alerts cutting MTTD from 1 hour to 5 minutes, and implemented Azure Blob encryption and Snowflake RBAC to protect PII and support SOC 2 controls.</li>
         </ul>
-        <div class="tags"><span>Python</span><span>SQL</span><span>Spatial Analysis</span><span>Power BI</span><span>Forecasting</span><span>EDA</span></div>
+        <div class="tags"><span>Snowflake</span><span>AWS Glue</span><span>Azure Data Factory</span><span>Azure Functions</span><span>PySpark</span><span>PostgreSQL / PostGIS</span><span>Qlik Sense</span><span>Great Expectations</span><span>SOC 2</span></div>
       </article>
 
       <article class="exp">
-        <div class="top"><span class="d">Jun 2024 – Jul 2024 · Hybrid / Remote</span><span class="n">03</span></div>
-        <h3>Data Visualization &amp; Project Management Intern</h3>
-        <div class="org">Excelerate &amp; GlobalShala · Saint Louis University</div>
+        <div class="top"><span class="d">Oct 2019 – Jun 2021 · Irvine, CA</span><span class="n">03</span></div>
+        <h3>ETL Developer</h3>
+        <div class="org">Mercury Insurance · Irvine, CA</div>
         <ul>
-          <li>Collected, cleaned, and transformed raw digital marketing campaign datasets into interactive Power BI and SQL dashboards, delivering data-driven visual storytelling on engagement trends and KPIs.</li>
-          <li>Coordinated multi-phase technical and marketing projects at GlobalShala, defining project scopes, tracking milestones, and presenting progress reports to senior leadership.</li>
-          <li>Implemented automated validation and data-cleaning checks across sensitive datasets to ensure reporting accuracy and governance compliance.</li>
+          <li>Developed and optimized SQL-based transformations in Amazon Redshift, reducing insurance report generation time from 45 minutes to under 10 minutes.</li>
+          <li>Automated S3 source ingestion with Python and Boto3 (saving 15 hours weekly) and built distributed PySpark ETL jobs in AWS Glue lowering record rejection rates by 30%.</li>
+          <li>Implemented automated Python quality checks preventing 500+ erroneous records/week from entering the warehouse and optimized SQL deduplication &amp; source-to-target reconciliation across S3, Spark, and Redshift.</li>
+          <li>Built reusable Scala &amp; Apache Spark transformation jobs on Amazon EMR, tuning partitioning and executor memory to cut nightly batch processing from 6 hours to 2 hours.</li>
+          <li>Developed Amazon Kinesis streaming workflows, maintained Apache Airflow DAGs &amp; SLAs, and enforced AWS IAM roles and S3 bucket policies for governance.</li>
         </ul>
-        <div class="tags"><span>Power BI</span><span>SQL</span><span>Data Visualization</span><span>Project Management</span><span>KPI Dashboards</span></div>
-      </article>
-
-      <article class="exp">
-        <div class="top"><span class="d">Dec 2022 – Jul 2023 · Hybrid</span><span class="n">04</span></div>
-        <h3>Researcher &amp; Data Analyst</h3>
-        <div class="org">Entegra Sources Pvt. Ltd. · Kathmandu, Nepal</div>
-        <ul>
-          <li>Cleaned, transformed, and mapped survey, transactional, and operational data into standardized relational schemas using Python (Pandas, SQLAlchemy) and SQL.</li>
-          <li>Analyzed 5,000+ survey responses in SPSS and R (regression, ANOVA, chi-square) and authored statistical methodology and audit documentation.</li>
-        </ul>
-        <div class="tags"><span>Python</span><span>SQL</span><span>R</span><span>SPSS</span><span>Statistical Modeling</span><span>Relational Schemas</span></div>
-      </article>
-
-      <article class="exp">
-        <div class="top"><span class="d">Aug 2018 – Oct 2022 · On-site</span><span class="n">05</span></div>
-        <h3>Robotics Hardware Lead &amp; Treasurer</h3>
-        <div class="org">Electronics Project Club · Kathmandu, Nepal</div>
-        <ul>
-          <li>Programmed microcontroller firmware (C/C++ &amp; Python) for autonomous and remote-controlled robotics competing in inter-college engineering competitions.</li>
-          <li>Designed and integrated sensor arrays (ultrasonic, IR, and IMU) to implement real-time obstacle detection, line tracking, and PID motor-speed control algorithms.</li>
-          <li>Validated circuit schematics and hardware logic via simulation tools before prototyping and soldering custom PCB components, debugging edge-case sensor latency for robust performance.</li>
-        </ul>
-        <div class="tags"><span>C/C++</span><span>Python</span><span>Embedded Systems</span><span>PID Control</span><span>Sensors &amp; Robotics</span><span>PCB Prototyping</span></div>
+        <div class="tags"><span>Amazon Redshift</span><span>Scala</span><span>Apache Spark</span><span>Amazon EMR</span><span>AWS Glue</span><span>Python / Boto3</span><span>Kinesis</span><span>Apache Airflow</span></div>
       </article>
     </div>
 
-    <h2 class="section-header" style="margin-top:6rem">Education &amp; Credentials</h2>
+    <h2 class="section-header" style="margin-top:6rem">Certifications &amp; Education</h2>
     <div class="exp-grid">
       <article class="exp">
-        <div class="top"><span class="d">Graduated May 2026</span><span class="n">01</span></div>
-        <h3>M.S. in Analytics</h3>
-        <div class="org">Saint Louis University · St. Louis, MO</div>
+        <div class="top"><span class="d">Cloud &amp; Data Platform Credentials</span><span class="n">01</span></div>
+        <h3>Professional Certifications</h3>
+        <div class="org">Microsoft · Databricks · Snowflake · AWS</div>
         <ul>
-          <li>Focus on machine learning, deep learning, statistical modeling, data warehousing, and LLM prompt engineering / agent architectures.</li>
+          <li><b>Microsoft Certified: Fabric Data Engineer Associate (DP-700)</b></li>
+          <li><b>Databricks Certified Data Engineer Professional</b></li>
+          <li><b>SnowPro Advanced: Data Engineer</b></li>
+          <li><b>AWS Certified Data Engineer – Associate</b></li>
         </ul>
       </article>
 
       <article class="exp">
-        <div class="top"><span class="d">2017 – 2022</span><span class="n">02</span></div>
-        <h3>B.E. in Electronics &amp; Communication</h3>
-        <div class="org">Tribhuvan University · Nepal</div>
+        <div class="top"><span class="d">Conferred 2026</span><span class="n">02</span></div>
+        <h3>Master of Science in Analytics</h3>
+        <div class="org">Saint Louis University</div>
         <ul>
-          <li>Foundation in probability, statistics, signal processing, embedded microcontrollers, and digital hardware logic.</li>
-        </ul>
-      </article>
-
-      <article class="exp">
-        <div class="top"><span class="d">Professional Accreditations</span><span class="n">03</span></div>
-        <h3>Certifications &amp; Datathons</h3>
-        <div class="org">Industry &amp; Research Credentials</div>
-        <ul>
-          <li><b>AI Engineer for Data Scientists Associate</b> — DataCamp (PyTorch neural network architectures, custom loss functions, scikit-learn ML pipelines).</li>
-          <li><b>Building with Claude &amp; Anthropic API</b> — Anthropic (Prompt caching, MCP tool integration, production evaluation loops).</li>
-          <li><b>WashU I2DB Diabetes Risk Prediction Datathon</b> — WashU Institute for Informatics &amp; SLU (Built XGBoost + LightGBM ensemble, AUC 0.8520, Optuna, 59 clinical features, SHAP explainability).</li>
+          <li>Advanced graduate coursework in data warehousing, dimensional modeling, statistical analytics, machine learning, and distributed data systems.</li>
         </ul>
       </article>
     </div>
@@ -419,13 +441,14 @@ footer .soc a:hover{color:var(--primary)}
       <div class="nb">
         <span class="about-tag">About the engineer</span>
         <h2>Hi, I'm Asmi.</h2>
-        <p>I come from an electronics and communication background and hold a Master's in Analytics. I like systems that are measurable: a retrieval pipeline with an eval set, a model with an explanation, a query that returns in under a second.</p>
-        <p>Outside of building, I read papers on local LLM inference and write small validation tools.</p>
+        <p>I am a Senior Data Engineer and analytics professional with approximately 7 years of experience across healthcare, banking, and insurance. My focus is building resilient ETL/ELT pipelines, batch and streaming lakehouses, tested dimensional models, and clean semantic layers that teams trust.</p>
+        <p>Whether cutting warehouse query latency, migrating legacy Hadoop/SSIS workloads to AWS and Azure, enforcing HIPAA/SOC 2 governance, or mentoring engineers, I believe reliable data infrastructure is the foundation of every decision.</p>
       </div>
       <div class="nb kv">
-        <div><b>Focus</b><span>RAG, agents, evaluation, data engineering</span></div>
-        <div><b>Languages</b><span>Python, SQL, Go, C/C++, R</span></div>
-        <div><b>Based in</b><span>Tallahassee, FL</span></div>
+        <div><b>Focus</b><span>Lakehouses, ETL/ELT, dimensional modeling, BI &amp; governance</span></div>
+        <div><b>Core Stack</b><span>Python, SQL, PySpark, Scala, Databricks, Snowflake, dbt, Redshift</span></div>
+        <div><b>Clouds &amp; BI</b><span>AWS, Azure, Power BI, Tableau, Qlik Sense, Terraform</span></div>
+        <div><b>Contact</b><span>asmibas18@gmail.com · 314-732-5088</span></div>
       </div>
     </div>
     <div class="quote"><p>"Not every complex problem needs more data. Most need a better system."</p></div>
@@ -436,10 +459,10 @@ footer .soc a:hover{color:var(--primary)}
 <section id="resume">
   <div class="container" style="text-align:center">
     <h2 class="section-header">Resume</h2>
-    <p class="sub">One page, AI Engineer track. Download it, or read the code on GitHub.</p>
+    <p class="sub">Senior Data Engineer · Data Analytics &amp; Business Intelligence. View or download the full two-page resume PDF.</p>
     <div class="cta-group" style="justify-content:center">
-      <a class="btn btn-primary" href="Asmi_Basnet_Resume_AI_Engineer.pdf" target="_blank" rel="noopener">Open Resume (PDF) ↗</a>
-      <a class="btn btn-secondary" href="Asmi_Basnet_Resume_AI_Engineer.pdf" download="Asmi_Basnet_Resume.pdf">Download</a>
+      <a class="btn btn-primary" href="Asmi_Basnet_Resume_Senior_Data_Engineer.pdf" target="_blank" rel="noopener">Open Resume (PDF) ↗</a>
+      <a class="btn btn-secondary" href="Asmi_Basnet_Resume_Senior_Data_Engineer.pdf" download="Asmi_Basnet_Resume_Senior_Data_Engineer.pdf">Download</a>
       <a class="btn btn-secondary" href="https://github.com/AsmiBasnet" target="_blank" rel="noopener">View GitHub</a>
     </div>
   </div>
@@ -449,12 +472,12 @@ footer .soc a:hover{color:var(--primary)}
 <section id="contact">
   <div class="container">
     <h2 class="section-header">Get In Touch</h2>
-    <p class="sub">AI Engineer and Forward Deployed Engineer roles, or a conversation about RAG and data systems.</p>
+    <p class="sub">Senior Data Engineer, Data Analytics, and Business Intelligence roles, or conversations about cloud lakehouses and data platforms.</p>
     <div class="contact-grid">
       <a href="https://github.com/AsmiBasnet" target="_blank" rel="noopener"><b>GitHub</b><span>@AsmiBasnet</span></a>
       <a href="https://www.linkedin.com/in/asmibasnet/" target="_blank" rel="noopener"><b>LinkedIn</b><span>in/asmibasnet</span></a>
       <a href="mailto:asmibas18@gmail.com"><b>Email</b><span>asmibas18@gmail.com</span></a>
-      <div><b>Location</b><span>Tallahassee, FL</span></div>
+      <a href="tel:+13147325088"><b>Phone</b><span>314-732-5088</span></a>
     </div>
   </div>
 </section>
@@ -528,10 +551,10 @@ const DIAG_NEPAL=()=>{const src=["NDRRMA / BIPAD","DHM river gauges","Dept. of R
  ,"cross_reference_district compares evidence across all 77 districts")};
 
 const ART=[POLICY,ART_RAW[7],ART_RAW[1],ART_RAW[0],ART_RAW[2],ART_RAW[3],ART_RAW[4],ART_RAW[5],ART_RAW[6]];
-const artCss=i=>{const svg=ART[i%ART.length]();return `linear-gradient(180deg,rgba(0,0,0,.38),rgba(0,0,0,0) 45%),linear-gradient(0deg,rgba(0,0,0,.5),rgba(0,0,0,0) 40%),url('data:image/svg+xml,${encodeURIComponent(svg).replace(/'/g,"%27")}') center/cover`};
+const artCss=i=>{const idx=(P[i]&&P[i].art!==undefined)?P[i].art:i;const svg=ART[idx%ART.length]();return `linear-gradient(180deg,rgba(0,0,0,.38),rgba(0,0,0,0) 45%),linear-gradient(0deg,rgba(0,0,0,.5),rgba(0,0,0,0) 40%),url('data:image/svg+xml,${encodeURIComponent(svg).replace(/'/g,"%27")}') center/cover`};
 const GH="https://github.com/AsmiBasnet";
 const P=[
-{c:"ai",type:"MCP agent tools · Live demo",title:"Nepal Disaster Watch (नेपाल विपद् वाच)",lead:true,
+{c:"ai",art:1,type:"MCP agent tools · Live demo",title:"Nepal Disaster Watch (नेपाल विपद् वाच)",lead:true,
  hook:"A live map app that exposes 11 native WebMCP tools so an AI agent and a human responder look at the same disaster evidence.",
  overview:"Disaster evidence in Nepal is spread across separate sources: NDRRMA/BIPAD incidents, DHM river gauges, Department of Roads closures, UN GDACS alerts, Copernicus GloFAS forecasts and Copernicus EMS damage grading. Nepal Disaster Watch brings them together and exposes 11 native WebMCP tools. Built with Sushrit Kafle for OpenAI's WebMCP Challenge. It is an independent open-source project, not an official warning service.",
  features:"6 read tools, including cross_reference_district, which compares evidence from every source across all 77 districts. 5 write tools that pan the live Leaflet map, filter records and open drill-downs in sync with what the human responder is looking at. Every feed reports its own status (live, unreachable or snapshot), so nothing fails silently.",
@@ -539,7 +562,25 @@ const P=[
  flow:["6 data sources","Feed adapters","WebMCP: 11 tools","Live map"],diagram:"nepal",
  tech:["TypeScript","WebMCP","Leaflet","REST APIs","GeoJSON"],metrics:["11 MCP tools","77 districts","6 sources"],tags:["WebMCP","TypeScript","Leaflet"],
  links:[["Live App ↗","https://asmibasnet.github.io/webMCP/"],["GitHub ↗","https://github.com/AsmiBasnet/webMCP"],["Watch Demo ↗","https://www.youtube.com/watch?v=WUSkyWGUuVg"]]},
-{c:"ai",type:"Offline RAG suite · SPS Group Project",title:"PolicyGuard: Offline RAG Compliance Suite (SPS Group Project)",
+{c:"data",art:5,type:"Data warehouse",title:"SCD Type-2 Workforce Warehouse",
+ hook:"Slowly changing dimensions across 10,000+ employee history records in DuckDB.",
+ overview:"A data warehouse implementing Slowly Changing Dimension Type 2 with surrogate keys, effective and end timestamps and an is_current flag across 10,000+ employee records, plus an NLP sentiment pass on exit feedback.",
+ features:"Historical change tracking, point-in-time queries, tenure analytics and sentiment classification.",
+ results:"10,000+ employee records with full change history (surrogate keys, effective and end dates, is_current flag).",
+ flow:["Raw events","Staging","SCD Type-2 model","Analytics layer"],tech:["SQL CTEs","Window functions","DuckDB","Streamlit","NLP"],metrics:["10k+ records","Surrogate keys"],tags:["SCD Type-2","DuckDB","SQL"],url:"https://github.com/AsmiBasnet/scd"},
+{c:"data",art:5,type:"Data modeling & SQL",title:"E-Commerce Analytics & RFM Segmentation",
+ hook:"Relational schema design modeling 8,000+ transactions with 12 advanced SQL models, CTEs, and cohort retention analysis.",
+ overview:"Relational schema design modeling 8,000+ transactional records across a 5-table normalized schema. Implements 12 production-grade SQL queries with nested CTEs and window functions, RFM customer segmentation, and 3-month cohort retention analysis.",
+ features:"Normalized 5-table schema, RFM customer segmentation, 3-month acquisition cohort retention, and product affinity pairs.",
+ results:"8,000+ transactional records analyzed; identified top 30% customer segment generating 60% of total revenue.",
+ flow:["Transactions","5-table 3NF schema","Modular SQL CTEs","RFM Cohorts"],tech:["PostgreSQL","DuckDB","SQL CTEs","Window Functions","Python","Seaborn"],metrics:["8,000+ records","12 SQL models","RFM Segments"],tags:["SQL CTEs","DuckDB","PostgreSQL"],url:"https://github.com/AsmiBasnet/ecommerce-analytics-sql"},
+{c:"sys",art:7,type:"Data quality tooling",title:"Compliance Data Quality Engine in Go",
+ hook:"A Go command-line tool that validates records and writes formatted Excel reports.",
+ overview:"A data validation tool in Go using Excelize that audits records, checks referential integrity and generates multi-tab Excel workbooks of the results.",
+ features:"CLI execution, schema violation logging and styled summary sheets.",
+ results:"Checks referential integrity and writes a multi-tab Excel report for every run.",
+ flow:["Tabular input","Go validators","Integrity checks","Excel report"],tech:["Go","Excelize","Data quality","CLI"],metrics:["Go CLI","Excel reports"],tags:["Go","Excelize","Data quality"],url:"https://github.com/AsmiBasnet/Compliance-Data-Quality---Excel-Report-Generator-in-Go"},
+{c:"ai",art:0,type:"Offline RAG suite · SPS Group Project",title:"PolicyGuard: Offline RAG Compliance Suite (SPS Group Project)",
  hook:"Ask questions across policy documents and get cited answers, conflict flags and clarifying questions, all without data leaving the machine.",
  overview:"PolicyGuard runs fully offline via on-device Ollama LLMs, so policy documents never leave the machine. A two-stage guardrail and chain-of-thought verification engine checks citations sentence-by-sentence, flags contradictory policies (FLAG_CONFLICT) and asks for missing context (CLARIFY), so reviewers see conflicts with their sources instead of reading whole handbooks. Developed as an SPS Corps group project with both a Streamlit UI and a full React + FastAPI glassmorphism interface.",
  features:"Cited answers with strict grounding, FLAG_CONFLICT for contradicting policies, CLARIFY when context is missing, a proactive cross-document contradiction scanner, Policy Health Score (0-100), and automated PDF audit report generation.",
@@ -547,70 +588,52 @@ const P=[
  flow:["PDF docs","ChromaDB embeddings","Ollama LLM","Sentence verification","Answer / Clarify / Flag"],diagram:"policy",
  tech:["Python","Ollama (Qwen 2.5 / Llama 3)","ChromaDB","FastAPI","React","Streamlit","Docker Compose"],metrics:["Fully offline","Two-stage guardrails","Conflict detection"],tags:["RAG","Ollama","FastAPI","ChromaDB","SPS Group Project"],
  links:[["GitHub Repo ↗","https://github.com/AsmiBasnet/SPS-group-project"],["Details Above ↑","#projects"]],url:"https://github.com/AsmiBasnet/SPS-group-project"},
-{c:"ai",type:"Healthcare analytics",title:"CareGap: Clinical Decision Support Prototype",
+{c:"data",art:2,type:"Healthcare Data Analytics",title:"Synthea Healthcare Anxiety & Triage Analytics",
+ hook:"Analytical framework addressing the clinical anxiety period between lab results and provider consultations using synthetic patient cohorts.",
+ overview:"Analyzes synthetic patient health journeys to support clinical workflows during the critical anxiety gap between diagnostic lab release and caregiver consultation, helping overburdened providers triage and prioritize patient follow-ups.",
+ features:"Synthea patient cohort filtering, longitudinal condition tracking, care timeline mapping, and caregiver workload triage.",
+ results:"Provides structured analytics and risk stratification across synthetic patient records to mitigate communication delays in care delivery.",
+ flow:["Synthea logs","Cohort filtering","Timeline mapping","Caregiver triage"],
+ tech:["Python","Pandas","Data Analytics","Healthcare Informatics"],metrics:["Synthetic cohorts","Caregiver triage","Timeline analytics"],tags:["Healthcare Analytics","Python","Synthea"],url:"https://github.com/AsmiBasnet/SyntheaBasedHealthcareData-Analysis"},
+{c:"ai",art:2,type:"Healthcare analytics",title:"CareGap: Clinical Decision Support Prototype",
  hook:"Risk scoring and a retrieval assistant over 34,000+ synthetic (Synthea) patient records.",
  overview:"A risk model (Lasso, Random Forest, XGBoost) for diabetes and hypertension deterioration on 34,000+ synthetic Synthea patient records, with per-patient SHAP explanations and a what-if simulator. A RAG assistant fails over from the local model to Gemini and has guardrails that block dosage suggestions. All data is synthetic.",
  features:"Cohort queries in DuckDB, three-model risk scoring, SHAP explanations, a what-if simulator, CDC growth-chart calculations for patients under 18, and a RAG assistant with failover and guardrails.",
  results:"34,000+ synthetic patient records. 3 models compared. SHAP explanation for every prediction. No clinical accuracy claim is made, because the data is synthetic.",
  flow:["Synthea data","DuckDB","XGBoost","SHAP","RAG assistant"],tech:["Python","DuckDB","scikit-learn","XGBoost","SHAP","FAISS","Ollama","Gemini","Streamlit","Docker"],metrics:["34k+ synthetic records","3-model ensemble","SHAP"],tags:["DuckDB","XGBoost","SHAP"],url:"https://github.com/AsmiBasnet/CAREGAP_APP"},
-{c:"data",type:"Data warehouse",title:"SCD Type-2 Workforce Warehouse",
- hook:"Slowly changing dimensions across 10,000+ employee history records in DuckDB.",
- overview:"A data warehouse implementing Slowly Changing Dimension Type 2 with surrogate keys, effective and end timestamps and an is_current flag across 10,000+ employee records, plus an NLP sentiment pass on exit feedback.",
- features:"Historical change tracking, point-in-time queries, tenure analytics and sentiment classification.",
- results:"10,000+ employee records with full change history (surrogate keys, effective and end dates, is_current flag).",
- flow:["Raw events","Staging","SCD Type-2 model","Analytics layer"],tech:["SQL CTEs","Window functions","DuckDB","Streamlit","NLP"],metrics:["10k+ records","Surrogate keys"],tags:["SCD Type-2","DuckDB","SQL"],url:"https://github.com/AsmiBasnet/scd"},
-{c:"data",type:"Data modeling & SQL",title:"E-Commerce Analytics & RFM Segmentation",
- hook:"Relational schema design modeling 8,000+ transactions with 12 advanced SQL models, CTEs, and cohort retention analysis.",
- overview:"Relational schema design modeling 8,000+ transactional records across a 5-table normalized schema. Implements 12 production-grade SQL queries with nested CTEs and window functions, RFM customer segmentation, and 3-month cohort retention analysis.",
- features:"Normalized 5-table schema, RFM customer segmentation, 3-month acquisition cohort retention, and product affinity pairs.",
- results:"8,000+ transactional records analyzed; identified top 30% customer segment generating 60% of total revenue.",
- flow:["Transactions","5-table 3NF schema","Modular SQL CTEs","RFM Cohorts"],tech:["PostgreSQL","DuckDB","SQL CTEs","Window Functions","Python","Seaborn"],metrics:["8,000+ records","12 SQL models","RFM Segments"],tags:["SQL CTEs","DuckDB","PostgreSQL"],url:"https://github.com/AsmiBasnet/ecommerce-analytics-sql"},
-{c:"ml",type:"Forecasting",title:"Retail Sales Forecasting & Anomaly Detection",
- hook:"Prophet and a PyTorch LSTM combined, with anomaly flags and generated summaries.",
- overview:"Forecasting that combines Facebook Prophet for trend and seasonality with a PyTorch LSTM, plus statistical anomaly alerts and a generated plain-language summary.",
- features:"Hybrid forecasting, outlier detection at +/- 2.5 sigma, confidence intervals and a Streamlit interface.",
- results:"Hybrid Prophet + LSTM model with automated anomaly flags at +/- 2.5 sigma.",
- flow:["Time series","Prophet","LSTM residuals","Anomaly flags","Summary"],tech:["Python","Prophet","PyTorch","scikit-learn","Streamlit"],metrics:["Prophet + LSTM","Anomaly alerts"],tags:["PyTorch","Prophet","Streamlit"],url:"https://github.com/AsmiBasnet/-AI-based-retail-Sales-Forecasting-Anomaly-Detection-System"},
-{c:"ml",type:"Computer vision",title:"Pulmonary Condition Classifier",
- hook:"A custom CNN compared against a pre-trained ResNet on 33,000+ chest X-rays.",
- overview:"Multi-class CNNs trained on 33,000+ chest X-rays (COVID-QU-Ex) with augmentation, dropout, batch norm and learning-rate scheduling, then compared against a pre-trained ResNet.",
- features:"Model comparison with confusion matrices, sensitivity and specificity.",
- results:"33,000+ chest X-rays. Custom CNN vs pre-trained ResNet compared using confusion matrices, sensitivity and specificity.",
- flow:["X-rays","Augmentation","CNN / ResNet","Classifier"],tech:["PyTorch","torchvision","ResNet","Matplotlib"],metrics:["33k+ images","CNN vs ResNet"],tags:["PyTorch","ResNet","CNN"],url:"https://github.com/AsmiBasnet/-From-MLP-to-CNN-Improving-CIFAR-10-Image-Classification-with-Deep-Learning"},
-{c:"sys",type:"Data quality tooling",title:"Compliance Data Quality Engine in Go",
- hook:"A Go command-line tool that validates records and writes formatted Excel reports.",
- overview:"A data validation tool in Go using Excelize that audits records, checks referential integrity and generates multi-tab Excel workbooks of the results.",
- features:"CLI execution, schema violation logging and styled summary sheets.",
- results:"Checks referential integrity and writes a multi-tab Excel report for every run.",
- flow:["Tabular input","Go validators","Integrity checks","Excel report"],tech:["Go","Excelize","Data quality","CLI"],metrics:["Go CLI","Excel reports"],tags:["Go","Excelize","Data quality"],url:"https://github.com/AsmiBasnet/Compliance-Data-Quality---Excel-Report-Generator-in-Go"},
-{c:"data",type:"Analytics",title:"Price Gouging & Fraud Detection (NYS OAG)",
- hook:"Price-spike detection based on New York General Business Law 396-r thresholds.",
- overview:"A detection model that applies New York State GBL 396-r statutory thresholds to transaction data, flags abnormal price surges and produces audit-ready reports.",
- features:"Baseline price computation, surge flags and report export.",
- results:"Applies the NY GBL 396-r threshold to flag price surges and export an audit-ready report.",
- flow:["Transactions","Threshold calc","Outlier flags","Report"],tech:["Python","Pandas","Statistics","Streamlit"],metrics:["GBL 396-r","Surge flags"],tags:["Python","Fraud analytics","Streamlit"],url:"https://github.com/AsmiBasnet/Price-Gouging-Fraud-Detection-Project"},
-{c:"sys",type:"Pattern Detection",title:"Zombie Subscription Detector",
- hook:"End-to-end analytics detecting recurring billing cycles and stealth price creep from raw transactions.",
- overview:"Data analytics tool parsing unstructured banking logs using fuzzy tokenizers to flag stealth price increases, calculate payment periodicity, and identify forgotten subscriptions.",
- features:"Fuzzy matching, recurring periodicity calculation, price drift alerts, and cost-savings analytics.",
- results:"Automated transaction categorization with diagnostic dashboards for annual cost leakages.",
- flow:["Bank logs","Fuzzy parser","Periodicity engine","Price drift alerts"],tech:["Python","Pandas","Pattern Recognition","Anomaly Detection"],metrics:["Pattern Detection","Price Drift","Savings Engine"],tags:["Python","Pandas","Anomaly Detection"],url:"https://github.com/AsmiBasnet/AsmiBasnet-zombie-subscription-detector"},
-{c:"ai",type:"Human-in-the-Loop AI · SPS Corps",title:"DevScale: AI Content Pipeline & Decision Dashboard",
+{c:"ai",art:3,type:"Human-in-the-Loop AI · SPS Corps",title:"DevScale: AI Content Pipeline & Decision Dashboard",
  hook:"Interactive decision-support dashboard balancing LLM automation, reviewer capacity, brand safety, and Net Economic Value.",
  overview:"Developed within the SPS Corps Analytics Initiative for DevScale (B2B SaaS). Solves the core trade-off in AI-generated social content: deciding which LLM-generated drafts auto-publish versus which require human editorial review to maximize ROI while preserving brand safety.",
  features:"Policy optimization trade-off curves (reviewer labor vs. brand incident risk across threshold τ), queue throughput and latency monitoring, ML model calibration (ROC/PR curves), and waterfall financial ledger for Net Economic Value.",
  results:"Simulates policy sweeps across threshold τ, editorial labor hours, and brand incident rates with dynamic Streamlit and Plotly visualizations.",
  flow:["LLM drafts","Auto-approval threshold τ","Reviewer queue","Brand safety filter","ROI ledger"],
  tech:["Python","Streamlit","Plotly","Pandas","SQLite","scikit-learn"],metrics:["Policy optimization","Queue throughput","ROI financial ledger"],tags:["Streamlit","Plotly","Human-in-the-Loop","SPS Corps"],url:"https://github.com/AsmiBasnet/devscale-social-pipeline-dashboard"},
-{c:"data",type:"Healthcare Data Analytics",title:"Synthea Healthcare Anxiety & Triage Analytics",
- hook:"Analytical framework addressing the clinical anxiety period between lab results and provider consultations using synthetic patient cohorts.",
- overview:"Analyzes synthetic patient health journeys to support clinical workflows during the critical anxiety gap between diagnostic lab release and caregiver consultation, helping overburdened providers triage and prioritize patient follow-ups.",
- features:"Synthea patient cohort filtering, longitudinal condition tracking, care timeline mapping, and caregiver workload triage.",
- results:"Provides structured analytics and risk stratification across synthetic patient records to mitigate communication delays in care delivery.",
- flow:["Synthea logs","Cohort filtering","Timeline mapping","Caregiver triage"],
- tech:["Python","Pandas","Data Analytics","Healthcare Informatics"],metrics:["Synthetic cohorts","Caregiver triage","Timeline analytics"],tags:["Healthcare Analytics","Python","Synthea"],url:"https://github.com/AsmiBasnet/SyntheaBasedHealthcareData-Analysis"}];
+{c:"data",art:8,type:"Analytics",title:"Price Gouging & Fraud Detection (NYS OAG)",
+ hook:"Price-spike detection based on New York General Business Law 396-r thresholds.",
+ overview:"A detection model that applies New York State GBL 396-r statutory thresholds to transaction data, flags abnormal price surges and produces audit-ready reports.",
+ features:"Baseline price computation, surge flags and report export.",
+ results:"Applies the NY GBL 396-r threshold to flag price surges and export an audit-ready report.",
+ flow:["Transactions","Threshold calc","Outlier flags","Report"],tech:["Python","Pandas","Statistics","Streamlit"],metrics:["GBL 396-r","Surge flags"],tags:["Python","Fraud analytics","Streamlit"],url:"https://github.com/AsmiBasnet/Price-Gouging-Fraud-Detection-Project"},
+{c:"sys",art:8,type:"Pattern Detection",title:"Zombie Subscription Detector",
+ hook:"End-to-end analytics detecting recurring billing cycles and stealth price creep from raw transactions.",
+ overview:"Data analytics tool parsing unstructured banking logs using fuzzy tokenizers to flag stealth price increases, calculate payment periodicity, and identify forgotten subscriptions.",
+ features:"Fuzzy matching, recurring periodicity calculation, price drift alerts, and cost-savings analytics.",
+ results:"Automated transaction categorization with diagnostic dashboards for annual cost leakages.",
+ flow:["Bank logs","Fuzzy parser","Periodicity engine","Price drift alerts"],tech:["Python","Pandas","Pattern Recognition","Anomaly Detection"],metrics:["Pattern Detection","Price Drift","Savings Engine"],tags:["Python","Pandas","Anomaly Detection"],url:"https://github.com/AsmiBasnet/AsmiBasnet-zombie-subscription-detector"},
+{c:"ml",art:4,type:"Forecasting",title:"Retail Sales Forecasting & Anomaly Detection",
+ hook:"Prophet and a PyTorch LSTM combined, with anomaly flags and generated summaries.",
+ overview:"Forecasting that combines Facebook Prophet for trend and seasonality with a PyTorch LSTM, plus statistical anomaly alerts and a generated plain-language summary.",
+ features:"Hybrid forecasting, outlier detection at +/- 2.5 sigma, confidence intervals and a Streamlit interface.",
+ results:"Hybrid Prophet + LSTM model with automated anomaly flags at +/- 2.5 sigma.",
+ flow:["Time series","Prophet","LSTM residuals","Anomaly flags","Summary"],tech:["Python","Prophet","PyTorch","scikit-learn","Streamlit"],metrics:["Prophet + LSTM","Anomaly alerts"],tags:["PyTorch","Prophet","Streamlit"],url:"https://github.com/AsmiBasnet/-AI-based-retail-Sales-Forecasting-Anomaly-Detection-System"},
+{c:"ml",art:6,type:"Computer vision",title:"Pulmonary Condition Classifier",
+ hook:"A custom CNN compared against a pre-trained ResNet on 33,000+ chest X-rays.",
+ overview:"Multi-class CNNs trained on 33,000+ chest X-rays (COVID-QU-Ex) with augmentation, dropout, batch norm and learning-rate scheduling, then compared against a pre-trained ResNet.",
+ features:"Model comparison with confusion matrices, sensitivity and specificity.",
+ results:"33,000+ chest X-rays. Custom CNN vs pre-trained ResNet compared using confusion matrices, sensitivity and specificity.",
+ flow:["X-rays","Augmentation","CNN / ResNet","Classifier"],tech:["PyTorch","torchvision","ResNet","Matplotlib"],metrics:["33k+ images","CNN vs ResNet"],tags:["PyTorch","ResNet","CNN"],url:"https://github.com/AsmiBasnet/-From-MLP-to-CNN-Improving-CIFAR-10-Image-Classification-with-Deep-Learning"}];
 P.forEach(p=>{if(!p.links)p.links=[["GitHub ↗",p.url]]});
-const CATS=[["all","All"],["ai","AI & RAG"],["ml","ML & Vision"],["data","Data & SQL"],["sys","Systems"]];
+const CATS=[["all","All"],["data","Data & SQL"],["sys","Quality & Systems"],["ai","AI & RAG"],["ml","ML & Vision"]];
 const $=id=>document.getElementById(id);
 let cur=0,tab="overview",filt="all";
 function cats(){ $("cats").innerHTML=CATS.map(([k,l])=>`<button class="category ${k===filt?'active':''}" data-k="${k}">${l}</button>`).join("");
